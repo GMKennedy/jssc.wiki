@@ -8,7 +8,8 @@
    * **macOS:** XCode with Command Line Utilities
    * **Windows:** Microsoft Visual C++ or mingw-w64
  * Maven, CMake
-   * **Linux:** `sudo apt install maven cmake g++`
+   * **Linux:** `sudo apt install maven cmake g++
+`                 
    * **macOS:** `brew install maven cmake`
    * **Windows:**
       * Manually install Maven from https://maven.apache.org/, adding `mvn.bat` directory to your `%PATH%`
@@ -17,8 +18,13 @@
 ### Steps
    ```bash
    mvn             # compile for current system
+   mvn -P mingw32  # cross-compile using mingw-w32 for Windows
    mvn -P mingw64  # cross-compile using mingw-w64 for Windows
-   mvn -P m32      # cross-compile using multi-lib for 32-bit Linux/Unix
+   mvn -P i386     # cross-compile using multi-lib for 32-bit x86/i386 Linux/Unix
+   mvn -P x86_64   # cross-compile using multi-lib for 64-bit x86/amd64 Linux/Unix 
+   mvn -P ppc64    # cross-compile using multi-lib for PowerPC Linux/Unix
+   mvn -P armhf    # cross-compile using multi-lib for arm 32 bit hard floating point Linux/Unix
+   mvn -P aarch64  # cross-compile using multi-lib for arm64 Linux/Unix
    mvn -P armmac   # cross-compile using Xcode tools
    mvn -P winaarch64  # cross-compile using MVSC for Arm64 Windows 
    ```
