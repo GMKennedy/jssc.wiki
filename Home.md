@@ -2,7 +2,7 @@
 * **note - Maven 3.3.9 or later is required for successful builds with current jssc branch 
 * **note - Cmake 3.0 or later is required for successful builds with current jssc branch 
 
- * JDK7+
+ * JDK8+
  * C++
    * **Linux:** `gcc`, `clang` or equivalent
    * **macOS:** XCode with Command Line Utilities
