@@ -2,6 +2,7 @@
 * note - 
    * Maven 3.3.9 or later is required for successful builds with current jssc branch 
    * Cmake 3.0 or later is required for successful builds with current jssc branch 
+   * GCC 5 or greater is required for arm
 
  * JDK8+
  * C++
@@ -9,10 +10,8 @@
    * **macOS:** XCode with Command Line Utilities
    * **Windows:** Microsoft Visual C++ or mingw-w64
  * Maven, CMake
-   * **Linux:** `sudo apt install maven cmake g++
-        *
-          * **i**
-`                 
+   * **Linux:** `sudo apt install maven cmake g++ 
+                     g++-multilib g++-arm-linux-gnueabihf libc6-dev-arm64-cross `                 
    * **macOS:** `brew install maven cmake`
    * **Windows:**
       * Manually install Maven from https://maven.apache.org/, adding `mvn.bat` directory to your `%PATH%`
