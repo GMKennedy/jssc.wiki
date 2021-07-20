@@ -9,6 +9,8 @@
    * **Windows:** Microsoft Visual C++ or mingw-w64
  * Maven, CMake
    * **Linux:** `sudo apt install maven cmake g++
+        *
+          * **i**
 `                 
    * **macOS:** `brew install maven cmake`
    * **Windows:**
