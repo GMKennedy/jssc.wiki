@@ -10,7 +10,8 @@
    * **Windows:** Microsoft Visual C++ or mingw-w64
  * Maven, CMake
    * **Linux:** `sudo apt install maven cmake g++' 
-            * the following packages are required for non native/cross compiling -    
+            
+* the following packages are required for non native/cross compiling -    
             'mingw-w64 g++-mingw-w64-i686 g++-arm-linux-gnueabihf g++-aarch64-linux-gnu'                 
    * **macOS:** `brew install maven cmake`
    * **Windows:**
