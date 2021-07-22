@@ -9,9 +9,9 @@
    * **macOS:** XCode with Command Line Utilities
    * **Windows:** Microsoft Visual C++ or mingw-w64
  * Maven, CMake
-   * **Linux:** `sudo apt install maven cmake g++ 
+   * **Linux:** `sudo apt install maven cmake g++' 
             * the following packages are required for non native/cross compiling -    
-            "mingw-w64 g++-mingw-w64-i686 g++-arm-linux-gnueabihf g++-aarch64-linux-gnu "                 
+            'mingw-w64 g++-mingw-w64-i686 g++-arm-linux-gnueabihf g++-aarch64-linux-gnu'                 
    * **macOS:** `brew install maven cmake`
    * **Windows:**
       * Manually install Maven from https://maven.apache.org/, adding `mvn.bat` directory to your `%PATH%`
