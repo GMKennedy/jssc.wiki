@@ -22,13 +22,16 @@
       * Please also note that you will need the Visual Studio to be initialized using vcvarsall in <host>_<target> notation:
 
 ###VsDevCmd x86_64 
+
 "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvarsall.bat" x64
 
 ###VsDevCmd x86 
+
 "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvarsall.bat" x64_x86
 
-###VsDevCmd 
-aarch64 "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvarsall.bat" x64_arm64
+###VsDevCmd aarch64 
+
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvarsall.bat" x64_arm64
 
 ### Steps
    ```bash
