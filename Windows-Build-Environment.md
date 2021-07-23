@@ -29,8 +29,8 @@ Steps
 
 Note: The paths below are samples and depend on the exact versions installed. For example for "Visual Studio Community 2019" vcvarsall.bat can be found here: C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvarsall.bat, while for "Build Tools for Visual Studio 2019" the file is found here: C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\VC\Auxiliary\Build\vcvarsall.bat.
 
-    _Open cmd for the following actions -if Visual Studio IDE is installed you will also have versions of PowerShell command line available that are_
-    _pre-configured for this-_
+    _Open "cmd" for the following actions -if Visual Studio IDE is installed you will also have versions of PowerShell command line available that are_
+    _pre-configured for this_
 
     
 Setup the Visual Studio build environment using vcvarsall in <host>_<target> notation:
