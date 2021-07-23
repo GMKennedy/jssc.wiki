@@ -2,9 +2,8 @@
 
 This builds the library based on the G++ compiler and its supplemental packages.  
 This will allow you to build native binaries for -
-
-       * Windows x86/x86_64 (mingw-w64-i686 and mingw-w64 respectively)
-       * Linux x86, Amd64, Arm, Arm64 and PPC64 native 
+* Windows x86/x86_64 (mingw-w64-i686 and mingw-w64 respectively)
+* Linux x86, Amd64, Arm, Arm64 and PPC64 native 
 
 Prerequisites
 
