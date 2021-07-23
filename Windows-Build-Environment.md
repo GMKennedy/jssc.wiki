@@ -1,4 +1,4 @@
-**# Setting up a Windows Development Environment**
+# Setting up a Windows Development Environment
 
 
 
