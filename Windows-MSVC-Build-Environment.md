@@ -17,13 +17,13 @@ Prerequisites
 Starting pont: A clean Windows 10 64-bit Installation with all patches
 
     
-        Install "Visual Studio Community 2019" or the "Build Tools for Visual Studio 2019" (https://visualstudio.microsoft.com/downloads/)
-        Windows 10 SDK
-        MSVC v142 - VS 2019 C++-x64/x86-Buildtools
-        MSVC v142 - VS 2019 C++-ARM64-Buildtools
-        Windows Universal CRT SDK
-        Manually install Maven from https://maven.apache.org/, adding mvn.bat directory to your %PATH%
-        Manually install CMake from https://cmake.org/download/, adding cmake.exe directory to your %PATH% 
+*         Install "Visual Studio Community 2019" or the "Build Tools for Visual Studio 2019" (https://visualstudio.microsoft.com/downloads/)
+*         Windows 10 SDK
+*         MSVC v142 - VS 2019 C++-x64/x86-Buildtools
+*         MSVC v142 - VS 2019 C++-ARM64-Buildtools
+*         Windows Universal CRT SDK
+*         Manually install Maven from https://maven.apache.org/, adding mvn.bat directory to your %PATH%
+*         Manually install CMake from https://cmake.org/download/, adding cmake.exe directory to your %PATH% 
         
 
 Steps
