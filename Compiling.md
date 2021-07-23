@@ -3,7 +3,7 @@
  * C++
    * **Linux:** `g++`, `clang` or equivalent
    * **macOS:** XCode with Command Line Utilities
-   * **Windows:** [Microsoft Visual C++](Windows%20Build%20Environment#visual-studio-components) (or cross-compile on Windows or Mac using mingw-w64)
+   * **Windows:** [Microsoft Visual C++](Windows%20Build%20Environment#visual-studio-components) (or [cross-compile using mingw-w64](FIXME!!!))
  * Maven, CMake
    * **Linux:** `sudo apt install maven cmake g++`             
    * **macOS:** `brew install maven cmake`
