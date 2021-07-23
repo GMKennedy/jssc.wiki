@@ -1,24 +1,17 @@
 ### Prerequisites
-* note - 
-   * Maven 3.3.9 or later is required for successful builds with current jssc branch 
-   * Cmake 3.0 or later is required for successful builds with current jssc branch 
-   
  * JDK7+
  * C++
-   * **Linux:** `gcc`, `clang` or equivalent
+   * **Linux:** `g++`, `clang` or equivalent
    * **macOS:** XCode with Command Line Utilities
-   * **Windows:** Microsoft Visual C++ or mingw-w64
+   * **Windows:** Microsoft Visual C++ (or cross-compile on Windows or Mac using mingw-w64)
  * Maven, CMake
-   * **Linux:** `sudo apt install maven cmake g++' 
-         
-    
-* the following packages are required for non native/cross compiling -    
-            'mingw-w64 g++-mingw-w64-i686 g++-arm-linux-gnueabihf g++-aarch64-linux-gnu g++-powerpc64le-linux-gnu'                 
+   * **Linux:** `sudo apt install maven cmake g++`             
    * **macOS:** `brew install maven cmake`
    * **Windows:**
-      * Manually install Maven from https://maven.apache.org/, adding `mvn.bat` directory to your `%PATH%`
-      * Manually install CMake from https://cmake.org/download/, adding `cmake.exe` directory to your `%PATH%`
-      * You will need to <a href="https://github.com/GMKennedy/jssc/wiki/Windows-Build-Environment">Initialize Windows Build Environment for target arch</a> 
+      * Manually install Java from https://adoptopenjdk.net
+      * Manually install Maven from https://maven.apache.org, adding `mvn.bat` directory to your `%PATH%`
+      * Manually install CMake from https://cmake.org/download, adding `cmake.exe` directory to your `%PATH%`
+      * You will need to [Initialize Windows Build Environment for the target architecture](Windows-Build-Environment)
   
 ### Steps
    ```bash
