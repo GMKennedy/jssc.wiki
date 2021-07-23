@@ -23,10 +23,8 @@ Starting pont: A clean Windows 10 64-bit Installation with all patches
         MSVC v142 - VS 2019 C++-x64/x86-Buildtools
         MSVC v142 - VS 2019 C++-ARM64-Buildtools
         Windows Universal CRT SDK
-    Install AdoptOpenJDK 8 for the target architecture (https://adoptopenjdk.net/index.html)
-    Install ant (https://ant.apache.org/bindownload.cgi).
-    Install Cygwin 64 Bit (https://cygwin.com/install.html)
-
+        Manually install Maven from https://maven.apache.org/, adding mvn.bat directory to your %PATH%
+        Manually install CMake from https://cmake.org/download/, adding cmake.exe directory to your %PATH% 
         make
 
         automake
@@ -49,32 +47,10 @@ Steps
 
 Note: The paths below are samples and depend on the exact versions installed. For example for "Visual Studio Community 2019" vcvarsall.bat can be found here: C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvarsall.bat, while for "Build Tools for Visual Studio 2019" the file is found here: C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\VC\Auxiliary\Build\vcvarsall.bat.
 
-    Open cmd for the following actions
+    Open cmd for the following actions <if Visual Studio IDE is installed you will also have versions of Powershell command line available that are
+    preconfigured for this> 
 
-    Point JAVA_HOME to the root of the target JDK:
-
-JAVA_HOME x86_64
-
-set JAVA_HOME=C:\Program Files\AdoptOpenJDK\jdk-8.0.222.10-hotspot
-
-JAVA_HOME x86
-
-set JAVA_HOME=C:\Program Files (x86)\AdoptOpenJDK\jdk-8.0.222.10-hotspot
-
-JAVA_HOME aarch64
-
-Native builds only. For cross-compiling, use x86_64.
-
-set JAVA_HOME=%USERPROFILE%\jdk-16-ea+19-windows-aarch64
-
-Ensure ant is accessible from the PATH
-
-set PATH=%USERPROFILE%\apache-ant-1.9.11\bin;%PATH%
-
-Include 64 Bit Cygwin in the path
-
-set PATH=C:\cygwin64\bin\;%PATH%
-
+    
 Setup the Visual Studio build environment using vcvarsall in <host>_<target> notation:
 VsDevCmd x86_64
 
