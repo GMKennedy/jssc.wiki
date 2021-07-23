@@ -47,6 +47,7 @@ VsDevCmd aarch64
 "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvarsall.bat" x64_arm64
 
 Run the build  - based on target -
+
                mvn -P x86      # cross-compile for 32-bit x86 
                mvn -P x86_64   # compile for 64-bit x86/amd64  
                mvn -P aarch64  # compile/cross-compile for arm64 
