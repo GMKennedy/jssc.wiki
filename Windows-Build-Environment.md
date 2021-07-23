@@ -15,6 +15,7 @@ Starting point: A clean Windows installation with all patches.
 * MSVC v142 - VS 2019 C++-x64/x86-Buildtools
 * MSVC v142 - VS 2019 C++-ARM64-Buildtools (optional, for ARM64 targets)
 * Windows Universal CRT SDK
+* Manually install Java from https://adoptopenjdk.net
 * Manually install Maven from https://maven.apache.org/, adding `mvn.bat` directory to your `%PATH%`
 * Manually install CMake from https://cmake.org/download/, adding `cmake.exe` directory to your `%PATH%`
         
