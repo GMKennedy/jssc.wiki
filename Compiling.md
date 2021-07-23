@@ -17,7 +17,7 @@
    mvn -P ppc64    # cross-compile using multi-lib for PowerPC Linux/Unix
    mvn -P armhf    # cross-compile using multi-lib for arm 32 bit hard floating point Linux/Unix
    mvn -P aarch64  # cross-compile using multi-lib for arm64 based on current host OS (Linux/Unix, MacOS, Windows)
-     ```
+   ```
 
 * **Important:** Call `mvn clean` between different compiler profiles.
 * **Note:** For other cross-compilation profiles or platforms search for `CMAKE_TOOLCHAIN_FILE` in `pom.xml`.  Each has a respective CMake toolchain file.
