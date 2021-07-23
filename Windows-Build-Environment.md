@@ -1,7 +1,8 @@
-**Setting up a Windows Development Environment**
+**# Setting up a Windows Development Environment**
 
 
-Setting up a Windows Development Environment
+
+
 
 This builds the library based on the Visual C++ compiler, but can be adjusted to work without if needed.
 Background
