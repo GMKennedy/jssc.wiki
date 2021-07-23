@@ -9,8 +9,8 @@ Prerequisites
 Starting point: A clean Ubuntu install with latest patches applied
 We will walk through this process with three different releases 
 
-        * Ubunutu 14.04 - Trusty Tahr
-        * Ubunutu 16.04 - Xenial Xerus
-        * Ubunutu 20.04 - Focal Fossa
+        * Ubunutu 14.04  Trusty Tahr
+        * Ubunutu 16.04  Xenial Xerus
+        * Ubunutu 20.04  Focal Fossa
 
 sudo apt-get install mingw-w64 binutils-mingw-w64-i686 gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf (14.04-16.04 g++-5-arm-linux-gnueabihf) g++-powerpc64le-linux-gnu
