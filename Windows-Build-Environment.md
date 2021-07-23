@@ -4,7 +4,7 @@ This builds the library based on the Visual C++ compiler.
 
 ## Background
 
-JSSC uses the Microsoft Visual Studio C++ compiler (MSVC) to compile native bits on Windows, set automatically using `VsDevCmd.bat`.  JSSC also supports the mingw cross-compiler, more information available here: [FIXME!!!!!!]
+JSSC uses the Microsoft Visual Studio C++ compiler (MSVC) to compile native bits on Windows, set automatically using `VsDevCmd.bat`.  JSSC also supports the [mingw cross-compiler](Cross-Compilation#windows-32-bit)
 
 ## Prerequisites
 
