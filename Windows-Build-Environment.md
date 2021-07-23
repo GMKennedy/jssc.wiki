@@ -10,11 +10,14 @@ JSSC uses the Microsoft Visual Studio C++ compiler (MSVC) to compile native bits
 
 Starting point: A clean Windows installation with all patches.
    
+### Visual Studio Components
 * Install "Visual Studio Community 2019" or the "Build Tools for Visual Studio 2019" (https://visualstudio.microsoft.com/downloads/)
 * Windows 10 SDK
 * MSVC v142 - VS 2019 C++-x64/x86-Buildtools
 * MSVC v142 - VS 2019 C++-ARM64-Buildtools (optional, for ARM64 targets)
 * Windows Universal CRT SDK
+
+### Maven, Cmake
 * Manually install Java from https://adoptopenjdk.net
 * Manually install Maven from https://maven.apache.org/, adding `mvn.bat` directory to your `%PATH%`
 * Manually install CMake from https://cmake.org/download/, adding `cmake.exe` directory to your `%PATH%`
