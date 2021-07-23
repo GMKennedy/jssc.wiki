@@ -46,5 +46,5 @@ VsDevCmd aarch64
 
 "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvarsall.bat" x64_arm64
 
-Run the build
+Run the build  "mvn -P <target architecture>"
 
