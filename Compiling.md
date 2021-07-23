@@ -7,11 +7,7 @@
  * Maven, CMake
    * **Linux:** `sudo apt install maven cmake g++`             
    * **macOS:** `brew install maven cmake`
-   * **Windows:**
-      * Manually install Java from https://adoptopenjdk.net
-      * Manually install Maven from https://maven.apache.org, adding `mvn.bat` directory to your `%PATH%`
-      * Manually install CMake from https://cmake.org/download, adding `cmake.exe` directory to your `%PATH%`
-      * You will need to [Initialize Windows Build Environment for the target architecture](Windows-Build-Environment)
+   * **Windows:**: See [[Windows Build Environment]]
   
 ### Steps
    ```bash
