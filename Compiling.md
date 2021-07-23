@@ -19,7 +19,7 @@
       * Manually install Maven from https://maven.apache.org/, adding `mvn.bat` directory to your `%PATH%`
       * Manually install CMake from https://cmake.org/download/, adding `cmake.exe` directory to your `%PATH%`
 
-      <a href="https://github.com/GMKennedy/jssc/wiki/Windows-Build-Environment">Initialize Windows Build Environment for target arch</a> 
+      *<a href="https://github.com/GMKennedy/jssc/wiki/Windows-Build-Environment">Initialize Windows Build Environment for target arch</a> 
   
 ### Steps
    ```bash
