@@ -8,6 +8,7 @@ Prerequisites
 
 Starting point: A clean Ubuntu install with latest patches applied
 We will walk through this process with three different releases 
+
         * Ubunutu 14.04 - Trusty Tahr
         * Ubunutu 16.04 - Xenial Xerus
         * Ubunutu 20.04 - Focal Fossa
