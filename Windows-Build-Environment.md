@@ -45,7 +45,7 @@ Starting point: A clean Windows installation with all patches.
     ### VsDevCmd x86
 
     ```bat
-    "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvarsall.bat" x64
+    "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvarsall.bat" x64_x86
     ```
 
     Compile:
