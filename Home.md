@@ -36,16 +36,11 @@
 ### Steps
    ```bash
    mvn             # compile for current system
-   mvn -P mingw32  # cross-compile using mingw-w32 for Windows
-   mvn -P mingw64  # cross-compile using mingw-w64 for Windows
-   mvn -P i386     # cross-compile using multi-lib for 32-bit x86/i386 Linux/Unix
    mvn -P x86_64   # cross-compile using multi-lib for 64-bit x86/amd64 Linux/Unix 
    mvn -P ppc64    # cross-compile using multi-lib for PowerPC Linux/Unix
    mvn -P armhf    # cross-compile using multi-lib for arm 32 bit hard floating point Linux/Unix
-   mvn -P aarch64  # cross-compile using multi-lib for arm64 Linux/Unix
-   mvn -P armmac   # cross-compile using Xcode tools
-   mvn -P winaarch64  # cross-compile using MVSC for Arm64 Windows 
-   ```
+   mvn -P aarch64  # cross-compile using multi-lib for arm64 based on current host os (Linux/Unix,
+     ```
 
 * **Important:** Call `mvn clean` between different compiler profiles.
 * **Note:** For other cross-compilation profiles or platforms search for `CMAKE_TOOLCHAIN_FILE` in `pom.xml`.  Each has a respective CMake toolchain file.
